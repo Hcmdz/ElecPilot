@@ -7,6 +7,7 @@ plugins {
 android {
     namespace = "com.HcmDz.ElecPilot"
     compileSdk = 37
+    compileSdkMinor = 1
     base.archivesName = "ElecPilot"
     buildToolsVersion = "37.0.0"
 
